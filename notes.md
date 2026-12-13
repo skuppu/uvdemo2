@@ -15,14 +15,14 @@ uv python uninstall <version>
 
 ### Running a script
 
-uv run main.py
-uv run --python 3.9 main.py
-uv run --with rich --with requests --python 3.9 main.py
+uv run hello.py
+uv run --python 3.9 hello.py
+uv run --with rich --with requests --python 3.9 hello.py
 
 ### Setup script with requirements and dependencies
-uv init --script main.py --python 3.9.25
-uv add --script main.py "rich"
-uv add --script main.py "requests"
+uv init --script hello.py --python 3.9.25
+uv add --script hello.py "rich"
+uv add --script hello.py "requests"
 
 # Notes
 
