@@ -24,6 +24,19 @@ uv init --script hello.py --python 3.9.25
 uv add --script hello.py "rich"
 uv add --script hello.py "requests"
 
+### Cleanup the dependencies installed in cache
+
+```
+# clean one single module
+uv cache clean rich     
+
+# Clear unused data and ephemeral environments (Recommended)
+uv cache prune
+
+# Wipe the entire cache
+uv cache clean
+```
+
 # Notes
 
 ## Reference
