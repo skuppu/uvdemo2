@@ -57,3 +57,23 @@ uv remove rich
 uv sync
 ```
 
+## Setup to run python notebook
+
+Step 1:
+VS Code requires ipykernel to communicate with and execute code inside Jupyter notebooks using your uv virtual environment
+
+uv add --dev ipykernel
+
+Step 2:
+Create notebook file `main.ipynb`
+
+Step 3:
+Install VS Code extensions Python and Jupyter
+
+Step 4:
+Select kernel
+
+Open main.ipynb file and top right corner, click `select Kernel`, select python environment and select current virtual environmnet
+
+Add code 
+Hit Ctrl+Alt+Enter to run
